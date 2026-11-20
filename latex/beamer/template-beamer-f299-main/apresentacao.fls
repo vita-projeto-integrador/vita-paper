@@ -1,6 +1,6 @@
-PWD c:\Users\guilh\OneDrive\Área de Trabalho\estudando\clones\pi-ponskan\artefatos\latex\template-beamer-f299-main
+PWD c:\Users\guilh\Documents\Codigo\PI\vita-paper\latex\beamer\template-beamer-f299-main
 INPUT C:\Users\guilh\AppData\Local\MiKTeX\miktex\data\le\pdftex\pdflatex.fmt
-INPUT c:\Users\guilh\OneDrive\Área de Trabalho\estudando\clones\pi-ponskan\artefatos\latex\template-beamer-f299-main\apresentacao.tex
+INPUT c:\Users\guilh\Documents\Codigo\PI\vita-paper\latex\beamer\template-beamer-f299-main\apresentacao.tex
 OUTPUT apresentacao.log
 INPUT C:\Users\guilh\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamer.cls
 INPUT C:\Users\guilh\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamer.cls
@@ -500,13 +500,13 @@ INPUT .\imgs\base\cps-logo.png
 INPUT .\imgs\base\cps-logo.png
 INPUT .\imgs\base\cps-logo.png
 INPUT .\imgs\base\cps-logo.png
-INPUT .\imgs\thumb.png
-INPUT .\imgs\thumb.png
-INPUT .\imgs\thumb.png
-INPUT .\imgs\thumb.png
-INPUT .\imgs\thumb.png
-INPUT .\imgs\thumb.png
-INPUT .\imgs\thumb.png
+INPUT .\imgs\Frame 115.png
+INPUT .\imgs\Frame 115.png
+INPUT .\imgs\Frame 115.png
+INPUT .\imgs\Frame 115.png
+INPUT .\imgs\Frame 115.png
+INPUT .\imgs\Frame 115.png
+INPUT .\imgs\Frame 115.png
 INPUT .\imgs\wallpaper.jpg
 INPUT .\imgs\wallpaper.jpg
 INPUT .\imgs\wallpaper.jpg
@@ -530,6 +530,44 @@ INPUT C:\Users\guilh\AppData\Local\Programs\MiKTeX\fonts\vf\google\roboto\Roboto
 INPUT C:\Users\guilh\AppData\Local\Programs\MiKTeX\fonts\tfm\google\roboto\Roboto-Regular-lf-t1--base.tfm
 INPUT C:\Users\guilh\AppData\Local\Programs\MiKTeX\fonts\vf\google\roboto\Roboto-Regular-lf-t1.vf
 INPUT C:\Users\guilh\AppData\Local\Programs\MiKTeX\fonts\tfm\google\roboto\Roboto-Regular-lf-t1--base.tfm
+INPUT .\imgs\base\fatec-rgt.png
+INPUT .\imgs\base\fatec-rgt.png
+INPUT .\imgs\base\fatec-rgt.png
+INPUT .\imgs\base\fatec-rgt.png
+INPUT .\imgs\base\governo-sp-secretaria-logo.png
+INPUT .\imgs\base\governo-sp-secretaria-logo.png
+INPUT .\imgs\base\governo-sp-secretaria-logo.png
+INPUT .\imgs\base\governo-sp-secretaria-logo.png
+INPUT .\imgs\base\cps-logo.png
+INPUT .\imgs\base\cps-logo.png
+INPUT .\imgs\base\cps-logo.png
+INPUT .\imgs\base\cps-logo.png
+INPUT .\imgs\problematizacao_mapa_mental.png
+INPUT .\imgs\problematizacao_mapa_mental.png
+INPUT .\imgs\problematizacao_mapa_mental.png
+INPUT .\imgs\problematizacao_mapa_mental.png
+INPUT .\imgs\problematizacao_mapa_mental.png
+INPUT .\imgs\problematizacao_mapa_mental.png
+INPUT .\imgs\problematizacao_mapa_mental.png
+INPUT C:\Users\guilh\AppData\Local\Programs\MiKTeX\fonts\tfm\google\roboto\Roboto-Italic-lf-t1.tfm
+INPUT .\imgs\wallpaper.jpg
+INPUT .\imgs\wallpaper.jpg
+INPUT .\imgs\wallpaper.jpg
+INPUT .\imgs\wallpaper.jpg
+INPUT .\imgs\base\fatec-rgt.png
+INPUT .\imgs\base\fatec-rgt.png
+INPUT .\imgs\base\fatec-rgt.png
+INPUT .\imgs\base\fatec-rgt.png
+INPUT .\imgs\base\governo-sp-secretaria-logo.png
+INPUT .\imgs\base\governo-sp-secretaria-logo.png
+INPUT .\imgs\base\governo-sp-secretaria-logo.png
+INPUT .\imgs\base\governo-sp-secretaria-logo.png
+INPUT .\imgs\base\cps-logo.png
+INPUT .\imgs\base\cps-logo.png
+INPUT .\imgs\base\cps-logo.png
+INPUT .\imgs\base\cps-logo.png
+INPUT C:\Users\guilh\AppData\Local\Programs\MiKTeX\fonts\vf\google\roboto\Roboto-Italic-lf-t1.vf
+INPUT C:\Users\guilh\AppData\Local\Programs\MiKTeX\fonts\tfm\google\roboto\Roboto-Italic-lf-t1--base.tfm
 INPUT .\imgs\base\fatec-rgt.png
 INPUT .\imgs\base\fatec-rgt.png
 INPUT .\imgs\base\fatec-rgt.png
@@ -567,37 +605,6 @@ INPUT C:\Users\guilh\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\sym
 INPUT C:\Users\guilh\AppData\Local\Programs\MiKTeX\fonts\tfm\google\roboto\Roboto-Italic-lf-t1.tfm
 INPUT C:\Users\guilh\AppData\Local\Programs\MiKTeX\fonts\tfm\google\roboto\Roboto-Italic-lf-t1.tfm
 INPUT C:\Users\guilh\AppData\Local\Programs\MiKTeX\fonts\tfm\google\roboto\Roboto-Italic-lf-t1.tfm
-INPUT C:\Users\guilh\AppData\Local\Programs\MiKTeX\fonts\tfm\google\roboto\Roboto-Italic-lf-t1.tfm
-INPUT .\imgs\wallpaper.jpg
-INPUT .\imgs\wallpaper.jpg
-INPUT .\imgs\wallpaper.jpg
-INPUT .\imgs\wallpaper.jpg
-INPUT .\imgs\base\fatec-rgt.png
-INPUT .\imgs\base\fatec-rgt.png
-INPUT .\imgs\base\fatec-rgt.png
-INPUT .\imgs\base\fatec-rgt.png
-INPUT .\imgs\base\governo-sp-secretaria-logo.png
-INPUT .\imgs\base\governo-sp-secretaria-logo.png
-INPUT .\imgs\base\governo-sp-secretaria-logo.png
-INPUT .\imgs\base\governo-sp-secretaria-logo.png
-INPUT .\imgs\base\cps-logo.png
-INPUT .\imgs\base\cps-logo.png
-INPUT .\imgs\base\cps-logo.png
-INPUT .\imgs\base\cps-logo.png
-INPUT C:\Users\guilh\AppData\Local\Programs\MiKTeX\fonts\vf\google\roboto\Roboto-Italic-lf-t1.vf
-INPUT C:\Users\guilh\AppData\Local\Programs\MiKTeX\fonts\tfm\google\roboto\Roboto-Italic-lf-t1--base.tfm
-INPUT .\imgs\base\fatec-rgt.png
-INPUT .\imgs\base\fatec-rgt.png
-INPUT .\imgs\base\fatec-rgt.png
-INPUT .\imgs\base\fatec-rgt.png
-INPUT .\imgs\base\governo-sp-secretaria-logo.png
-INPUT .\imgs\base\governo-sp-secretaria-logo.png
-INPUT .\imgs\base\governo-sp-secretaria-logo.png
-INPUT .\imgs\base\governo-sp-secretaria-logo.png
-INPUT .\imgs\base\cps-logo.png
-INPUT .\imgs\base\cps-logo.png
-INPUT .\imgs\base\cps-logo.png
-INPUT .\imgs\base\cps-logo.png
 INPUT .\imgs\wallpaper.jpg
 INPUT .\imgs\wallpaper.jpg
 INPUT .\imgs\wallpaper.jpg
@@ -655,6 +662,13 @@ INPUT .\imgs\base\cps-logo.png
 INPUT .\imgs\base\cps-logo.png
 INPUT .\imgs\base\cps-logo.png
 INPUT .\imgs\base\cps-logo.png
+INPUT .\imgs\ferramental_icones.png
+INPUT .\imgs\ferramental_icones.png
+INPUT .\imgs\ferramental_icones.png
+INPUT .\imgs\ferramental_icones.png
+INPUT .\imgs\ferramental_icones.png
+INPUT .\imgs\ferramental_icones.png
+INPUT .\imgs\ferramental_icones.png
 INPUT .\imgs\wallpaper.jpg
 INPUT .\imgs\wallpaper.jpg
 INPUT .\imgs\wallpaper.jpg

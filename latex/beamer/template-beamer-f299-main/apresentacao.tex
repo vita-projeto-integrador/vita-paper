@@ -159,11 +159,11 @@
 
 \begin{center}
 
-  \includegraphics[width=4cm, height=2cm]{imgs/thumb.png}
+  \includegraphics[width=4cm, height=3cm]{imgs/Frame 115.png}
 
   \vspace{1cm}
 
-  Clique \href{https://www.youtube.com/watch?v=Qy9XhNMbdHU}{aqui} para assistir.
+  \href{https://www.youtube.com/watch?v=cMngI7T1EUo}{Clique aqui para assistir}.
 \end{center}
 
 \vspace*{\fill}
@@ -189,16 +189,22 @@
   \includegraphics[width=\paperwidth,height=\paperheight]{imgs/wallpaper.jpg}%
 }
 \begin{frame}[b]{Problematização}
-  \begin{itemize}
-    \item \parbox{0.65\textwidth}{Brasil é o \textbf{maior produtor} de laranja do mundo \break (aprox. \textcolor{orange}{\textbf{75\%}} das exportações mundiais de suco)}
-    \break
-    \item \parbox{0.65\textwidth}{Citricultura é essencial para \textbf{agricultura familiar} \break (\textcolor{orange}{\textbf{+60\%}} dos estabelecimentos agrícolas do Vale do Ribeira)} 
-    \break
-    \item \parbox{0.65\textwidth}{\textbf{Pinta Preta} diminui produtividade pois causa quedas prematuras e manchas}
-    \item \parbox{0.65\textwidth}{Inspeção manual da doença ainda é \textbf{difícil} e \textbf{subjetiva}}
-    \item \parbox{0.65\textwidth}{Pequenos produtores não possuem \textbf{acesso adequado} à tecnologia}
-    \item \parbox{0.65\textwidth}{\textbf{Clima quente e úmido} da região favorece o desenvolvimento do fungo}
-  \end{itemize}
+
+
+  % \begin{}
+    \includegraphics[width=10.5cm, height=6cm]{imgs/problematizacao_mapa_mental.png}
+  % \end{left}
+
+  % \begin{itemize}
+  %   \item \parbox{0.65\textwidth}{Brasil é o \textbf{maior produtor} de laranja do mundo \break (aprox. \textcolor{orange}{\textbf{75\%}} das exportações mundiais de suco)}
+  %   \break
+  %   \item \parbox{0.65\textwidth}{Citricultura é essencial para \textbf{agricultura familiar} \break (\textcolor{orange}{\textbf{+60\%}} dos estabelecimentos agrícolas do Vale do Ribeira)} 
+  %   \break
+  %   \item \parbox{0.65\textwidth}{\textbf{Pinta Preta} diminui produtividade pois causa quedas prematuras e manchas}
+  %   \item \parbox{0.65\textwidth}{Inspeção manual da doença ainda é \textbf{difícil} e \textbf{subjetiva}}
+  %   \item \parbox{0.65\textwidth}{Pequenos produtores não possuem \textbf{acesso adequado} à tecnologia}
+  %   \item \parbox{0.65\textwidth}{\textbf{Clima quente e úmido} da região favorece o desenvolvimento do fungo}
+  % \end{itemize}
   
   \vfill
   
@@ -217,8 +223,13 @@
     \item \parbox{0.60\textwidth}{\textbf{Objetivo geral}: desenvolver sistema para detectar pinta preta em tangerinas usando técnicas de visão computacional}
     \item \parbox{0.60\textwidth}{\textbf{Objetivos específicos}:}
     \begin{itemize}
-      \item \parbox{0.55\textwidth}{Emitir recomendações de manejo personalizadas consultando \textcolor{orange}{\textbf{dados climáticos}}}
-      \item \parbox{0.55\textwidth}{Gerar mapa dos pontos de infecção e áreas de risco do pomar usando \textcolor{orange}{\textbf{geolocalização}}}
+      \item \parbox{0.6\textwidth} {Alcançar acurácia mínima de \textcolor{orange}{\textbf{80\%}} na identificação da Pinta Preta em fotos de tangerinas através de CNN;}
+      \break
+      \item \parbox{0.55\textwidth} {Garantir, desde o envio de imagens para análise até a exibição dos resultados, um tempo de processamento máximo de \textcolor{orange}{\textbf{10 segundos}};}
+      \break
+      \item \parbox{0.55\textwidth} {Desenvolver um algoritmo para recomendação de práticas de manejo com prazos, baseado em análise de \textcolor{orange}{\textbf{dados climáticos}};}
+      \break
+      \item \parbox{0.55\textwidth} {Desenvolver um mapeamento gráfico dos pontos de infecção analisados e suas respectivas áreas de risco no pomar, baseado no \textcolor{orange}{\textbf{georreferenciamento}} de dispositivos móveis.}
     \end{itemize}
   \end{itemize}
   
@@ -264,14 +275,17 @@
   \includegraphics[width=\paperwidth,height=\paperheight]{imgs/wallpaper.jpg}%
 }
 \begin{frame}[b]{Ferramental}
-  \begin{itemize}
-    \item \parbox{0.60\textwidth}{\textbf{Linguagens}: JavaScript, Python}
-    \item \parbox{0.60\textwidth}{\textbf{Frameworks e Bibliotecas}: React, Next, Node, Express, BullMQ, Sharp}
-    \item \parbox{0.60\textwidth}{\textbf{Banco de dados}: MySQL, Redis}
-    % \item \parbox{0.60\textwidth}{\textbf{Infraestrutura}: AWS, Docker, Kubernetes, etc}
-    \item \parbox{0.60\textwidth}{\textbf{Ferramentas}: Git, GitHub, VS Code, Figma, Jira}
-    % \item \parbox{0.60\textwidth}{\textbf{APIs} e integrações utilizadas}
-  \end{itemize}
+
+  \includegraphics[width=10.5cm, height=5cm]{imgs/ferramental_icones.png}
+
+  % \begin{itemize}
+    % \item \parbox{0.60\textwidth}{\textbf{Linguagens}: JavaScript, Python}
+    % \item \parbox{0.60\textwidth}{\textbf{Frameworks e Bibliotecas}: React, Next, Node, Express, BullMQ, Sharp}
+    % \item \parbox{0.60\textwidth}{\textbf{Banco de dados}: MySQL, Redis}
+    % % \item \parbox{0.60\textwidth}{\textbf{Infraestrutura}: AWS, Docker, Kubernetes, etc}
+    % \item \parbox{0.60\textwidth}{\textbf{Ferramentas}: Git, GitHub, VS Code, Figma, Jira}
+    % % \item \parbox{0.60\textwidth}{\textbf{APIs} e integrações utilizadas}
+  % \end{itemize}
   
   \vfill
   
@@ -350,9 +364,7 @@
 }
 \begin{frame}[b]{Apresentação Prática}
   \begin{itemize}
-    \item \parbox{0.60\textwidth}{\textbf{Demonstração} ao vivo do sistema}
-    \item \parbox{0.60\textwidth}{\textbf{Interface} e experiência do usuário}
-    \item \parbox{0.60\textwidth}{Principal \textbf{funcionalidade} implementada: Fluxo da análise de amostras}
+    \item \parbox{0.60\textwidth}{\textbf{Demonstração} ao vivo dos sistemas Web e Mobile}
     
   \end{itemize}
   

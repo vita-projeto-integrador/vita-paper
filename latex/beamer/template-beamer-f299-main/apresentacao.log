@@ -1,10 +1,10 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.5.18)  8 JUN 2026 00:15
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.5.18)  20 NOV 2026 15:14
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**"c:/Users/guilh/OneDrive/√Årea de Trabalho/estudando/clones/pi-ponskan/artefatos/latex/template-beamer-f299-main/apresentacao.tex"
-(c:/Users/guilh/OneDrive/√Årea de Trabalho/estudando/clones/pi-ponskan/artefatos/latex/template-beamer-f299-main/apresentacao.tex
+**c:/Users/guilh/Documents/Codigo/PI/vita-paper/latex/beamer/template-beamer-f299-main/apresentacao.tex
+(c:/Users/guilh/Documents/Codigo/PI/vita-paper/latex/beamer/template-beamer-f299-main/apresentacao.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-03-20>
 (C:\Users\guilh\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamer.cls
@@ -913,11 +913,11 @@ File: imgs/base/cps-logo.png Graphic file (type png)
 <use imgs/base/cps-logo.png>
 Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 182.
 (pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
-<imgs/thumb.png, id=67, 938.75719pt x 525.46312pt>
-File: imgs/thumb.png Graphic file (type png)
-<use imgs/thumb.png>
-Package pdftex.def Info: imgs/thumb.png  used on input line 182.
-(pdftex.def)             Requested size: 113.80626pt x 56.9031pt.
+<imgs/Frame 115.png, id=67, 1734.48pt x 1121.18875pt>
+File: imgs/Frame 115.png Graphic file (type png)
+<use imgs/Frame 115.png>
+Package pdftex.def Info: imgs/Frame 115.png  used on input line 182.
+(pdftex.def)             Requested size: 113.80379pt x 85.35152pt.
 <imgs/wallpaper.jpg, id=69, 1445.4pt x 813.0375pt>
 File: imgs/wallpaper.jpg Graphic file (type jpg)
 <use imgs/wallpaper.jpg>
@@ -937,525 +937,529 @@ Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 182.
 (pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
  [3
 
- <./imgs/wallpaper.jpg> <./imgs/thumb.png>]
+ <./imgs/wallpaper.jpg> <./imgs/Frame 115.png>]
 File: imgs/base/fatec-rgt.png Graphic file (type png)
 <use imgs/base/fatec-rgt.png>
-Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 206.
+Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 212.
 (pdftex.def)             Requested size: 28.34218pt x 12.80365pt.
 File: imgs/base/governo-sp-secretaria-logo.png Graphic file (type png)
 <use imgs/base/governo-sp-secretaria-logo.png>
-Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 206.
+Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 212.
 (pdftex.def)             Requested size: 136.51715pt x 24.18501pt.
 File: imgs/base/cps-logo.png Graphic file (type png)
 <use imgs/base/cps-logo.png>
-Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 206.
+Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 212.
 (pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
+<imgs/problematizacao_mapa_mental.png, id=78, 1927.2pt x 1084.05pt>
+File: imgs/problematizacao_mapa_mental.png Graphic file (type png)
+<use imgs/problematizacao_mapa_mental.png>
+Package pdftex.def Info: imgs/problematizacao_mapa_mental.png  used on input line 212.
+(pdftex.def)             Requested size: 298.74232pt x 170.70569pt.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/m/it' aliased to
+(Font)              `T1/Roboto-LF/regular/it' on input line 212.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/regular/it' will be
+(Font)              scaled to size 4.0pt on input line 212.
 
-Underfull \hbox (badness 10000) in paragraph at lines 206--206
-[]\T1/Roboto-LF/regular/n/8 Brasil È o \T1/Roboto-LF/bold/n/8 maior pro-du-tor \T1/Roboto-LF/regular/n/8 de la-ranja do mundo 
+Overfull \vbox (3.33147pt too high) detected at line 212
  []
 
-LaTeX Font Info:    Trying to load font information for U+msa on input line 206.
-(C:\Users\guilh\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+File: imgs/wallpaper.jpg Graphic file (type jpg)
+<use imgs/wallpaper.jpg>
+Package pdftex.def Info: imgs/wallpaper.jpg  used on input line 212.
+(pdftex.def)             Requested size: 455.23724pt x 256.07095pt.
+File: imgs/base/fatec-rgt.png Graphic file (type png)
+<use imgs/base/fatec-rgt.png>
+Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 212.
+(pdftex.def)             Requested size: 28.34218pt x 12.80365pt.
+File: imgs/base/governo-sp-secretaria-logo.png Graphic file (type png)
+<use imgs/base/governo-sp-secretaria-logo.png>
+Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 212.
+(pdftex.def)             Requested size: 136.51715pt x 24.18501pt.
+File: imgs/base/cps-logo.png Graphic file (type png)
+<use imgs/base/cps-logo.png>
+Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 212.
+(pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
+[4
+
+ <./imgs/problematizacao_mapa_mental.png>]
+File: imgs/base/fatec-rgt.png Graphic file (type png)
+<use imgs/base/fatec-rgt.png>
+Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 239.
+(pdftex.def)             Requested size: 28.34218pt x 12.80365pt.
+File: imgs/base/governo-sp-secretaria-logo.png Graphic file (type png)
+<use imgs/base/governo-sp-secretaria-logo.png>
+Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 239.
+(pdftex.def)             Requested size: 136.51715pt x 24.18501pt.
+File: imgs/base/cps-logo.png Graphic file (type png)
+<use imgs/base/cps-logo.png>
+Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 239.
+(pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 239.
+ (C:\Users\guilh\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 206.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 239.
  (C:\Users\guilh\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 LaTeX Font Info:    Font shape `T1/Roboto-LF/m/it' aliased to
-(Font)              `T1/Roboto-LF/regular/it' on input line 206.
+(Font)              `T1/Roboto-LF/regular/it' on input line 239.
 LaTeX Font Info:    Font shape `T1/Roboto-LF/regular/it' will be
-(Font)              scaled to size 8.0pt on input line 206.
+(Font)              scaled to size 8.0pt on input line 239.
 LaTeX Font Info:    Font shape `T1/Roboto-LF/m/it' aliased to
-(Font)              `T1/Roboto-LF/regular/it' on input line 206.
+(Font)              `T1/Roboto-LF/regular/it' on input line 239.
 LaTeX Font Info:    Font shape `T1/Roboto-LF/regular/it' will be
-(Font)              scaled to size 6.0pt on input line 206.
+(Font)              scaled to size 6.0pt on input line 239.
 LaTeX Font Info:    Font shape `T1/Roboto-LF/m/it' aliased to
-(Font)              `T1/Roboto-LF/regular/it' on input line 206.
+(Font)              `T1/Roboto-LF/regular/it' on input line 239.
 LaTeX Font Info:    Font shape `T1/Roboto-LF/regular/it' will be
-(Font)              scaled to size 5.0pt on input line 206.
-
-Underfull \hbox (badness 10000) in paragraph at lines 206--206
-[]\T1/Roboto-LF/regular/n/8 Citricultura È es-sen-cial para \T1/Roboto-LF/bold/n/8 agri-cul-tura fa-mi-liar 
- []
-
-LaTeX Font Info:    Font shape `T1/Roboto-LF/m/it' aliased to
-(Font)              `T1/Roboto-LF/regular/it' on input line 206.
-LaTeX Font Info:    Font shape `T1/Roboto-LF/regular/it' will be
-(Font)              scaled to size 4.0pt on input line 206.
+(Font)              scaled to size 5.0pt on input line 239.
 File: imgs/wallpaper.jpg Graphic file (type jpg)
 <use imgs/wallpaper.jpg>
-Package pdftex.def Info: imgs/wallpaper.jpg  used on input line 206.
+Package pdftex.def Info: imgs/wallpaper.jpg  used on input line 239.
 (pdftex.def)             Requested size: 455.23724pt x 256.07095pt.
 File: imgs/base/fatec-rgt.png Graphic file (type png)
 <use imgs/base/fatec-rgt.png>
-Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 206.
+Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 239.
 (pdftex.def)             Requested size: 28.34218pt x 12.80365pt.
 File: imgs/base/governo-sp-secretaria-logo.png Graphic file (type png)
 <use imgs/base/governo-sp-secretaria-logo.png>
-Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 206.
+Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 239.
 (pdftex.def)             Requested size: 136.51715pt x 24.18501pt.
 File: imgs/base/cps-logo.png Graphic file (type png)
 <use imgs/base/cps-logo.png>
-Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 206.
-(pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
-[4
-
-]
-File: imgs/base/fatec-rgt.png Graphic file (type png)
-<use imgs/base/fatec-rgt.png>
-Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 228.
-(pdftex.def)             Requested size: 28.34218pt x 12.80365pt.
-File: imgs/base/governo-sp-secretaria-logo.png Graphic file (type png)
-<use imgs/base/governo-sp-secretaria-logo.png>
-Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 228.
-(pdftex.def)             Requested size: 136.51715pt x 24.18501pt.
-File: imgs/base/cps-logo.png Graphic file (type png)
-<use imgs/base/cps-logo.png>
-Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 228.
-(pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
-File: imgs/wallpaper.jpg Graphic file (type jpg)
-<use imgs/wallpaper.jpg>
-Package pdftex.def Info: imgs/wallpaper.jpg  used on input line 228.
-(pdftex.def)             Requested size: 455.23724pt x 256.07095pt.
-File: imgs/base/fatec-rgt.png Graphic file (type png)
-<use imgs/base/fatec-rgt.png>
-Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 228.
-(pdftex.def)             Requested size: 28.34218pt x 12.80365pt.
-File: imgs/base/governo-sp-secretaria-logo.png Graphic file (type png)
-<use imgs/base/governo-sp-secretaria-logo.png>
-Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 228.
-(pdftex.def)             Requested size: 136.51715pt x 24.18501pt.
-File: imgs/base/cps-logo.png Graphic file (type png)
-<use imgs/base/cps-logo.png>
-Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 228.
+Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 239.
 (pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
  [5
 
 ]
 File: imgs/base/fatec-rgt.png Graphic file (type png)
 <use imgs/base/fatec-rgt.png>
-Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 258.
+Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 269.
 (pdftex.def)             Requested size: 28.34218pt x 12.80365pt.
 File: imgs/base/governo-sp-secretaria-logo.png Graphic file (type png)
 <use imgs/base/governo-sp-secretaria-logo.png>
-Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 258.
+Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 269.
 (pdftex.def)             Requested size: 136.51715pt x 24.18501pt.
 File: imgs/base/cps-logo.png Graphic file (type png)
 <use imgs/base/cps-logo.png>
-Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 258.
+Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 269.
 (pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
 LaTeX Font Info:    Font shape `T1/Roboto-LF/b/n' aliased to
-(Font)              `T1/Roboto-LF/bold/n' on input line 258.
+(Font)              `T1/Roboto-LF/bold/n' on input line 269.
 LaTeX Font Info:    Font shape `T1/Roboto-LF/bold/n' will be
-(Font)              scaled to size 6.0pt on input line 258.
+(Font)              scaled to size 6.0pt on input line 269.
 
-Underfull \hbox (badness 4144) in paragraph at lines 258--258
+Underfull \hbox (badness 4144) in paragraph at lines 269--269
 \T1/Roboto-LF/regular/n/6 res em Ci-tros Uti-li-zando
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 258--258
+Underfull \hbox (badness 10000) in paragraph at lines 269--269
 \T1/Roboto-LF/regular/n/6 TÈc-ni-cas de Pro-ces-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 258--258
+Underfull \hbox (badness 10000) in paragraph at lines 269--269
 \T1/Roboto-LF/regular/n/6 sa-mento de Ima-gens
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 258--258
+Underfull \hbox (badness 10000) in paragraph at lines 269--269
 \T1/Roboto-LF/regular/it/6 (Ri-beiro; Cas-tro Jorge;
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 258--258
+Underfull \hbox (badness 10000) in paragraph at lines 269--269
 []\T1/Roboto-LF/regular/n/6 Diferenciar gre-e-ning
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 258--258
+Underfull \hbox (badness 10000) in paragraph at lines 269--269
 \T1/Roboto-LF/regular/n/6 de ou-tras do-en-Áas
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 258--258
+Underfull \hbox (badness 10000) in paragraph at lines 269--269
 []\T1/Roboto-LF/regular/n/6 Scanner, Seg-men-ta-
  []
 
 
-Underfull \hbox (badness 1436) in paragraph at lines 258--258
+Underfull \hbox (badness 1436) in paragraph at lines 269--269
 [][]\T1/Roboto-LF/bold/n/6 43%[] \T1/Roboto-LF/regular/n/6 a []\T1/Roboto-LF/bold/n/6 63%[] \T1/Roboto-LF/regular/n/6 de acu-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 258--258
+Underfull \hbox (badness 10000) in paragraph at lines 269--269
 []\T1/Roboto-LF/regular/n/6 Similaridade en-tre
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 258--258
+Underfull \hbox (badness 10000) in paragraph at lines 269--269
 \T1/Roboto-LF/regular/n/6 sin-to-mas, Da-ta-set
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 258--258
+Underfull \hbox (badness 10000) in paragraph at lines 269--269
 []\T1/Roboto-LF/regular/n/6 IdentificaÁ„o de hu-an-
  []
 
 
-Underfull \hbox (badness 2310) in paragraph at lines 258--258
+Underfull \hbox (badness 2310) in paragraph at lines 269--269
 \T1/Roboto-LF/regular/n/6 Áıes de ci-tros uti-li-zando
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 258--258
+Underfull \hbox (badness 10000) in paragraph at lines 269--269
 []\T1/Roboto-LF/regular/n/6 Identificar gre-e-ning
  []
 
 
-Underfull \hbox (badness 1817) in paragraph at lines 258--258
+Underfull \hbox (badness 1817) in paragraph at lines 269--269
 \T1/Roboto-LF/regular/n/6 em fo-lhas de ci-tros
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 258--258
+Underfull \hbox (badness 10000) in paragraph at lines 269--269
 []\T1/Roboto-LF/regular/n/6 C‚meras di-gi-tais 
  []
 
 
-Underfull \hbox (badness 2837) in paragraph at lines 258--258
+Underfull \hbox (badness 2837) in paragraph at lines 269--269
 \T1/Roboto-LF/regular/n/6 Data aug-men-ta-tion 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 258--258
+Underfull \hbox (badness 10000) in paragraph at lines 269--269
 \T1/Roboto-LF/regular/n/6 Transfer Le-ar-ning 
  []
 
 
-Underfull \hbox (badness 3492) in paragraph at lines 258--258
+Underfull \hbox (badness 3492) in paragraph at lines 269--269
 [][]\T1/Roboto-LF/bold/n/6 95,99%[] \T1/Roboto-LF/regular/n/6 de acu-r·-cia
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 258--258
+Underfull \hbox (badness 10000) in paragraph at lines 269--269
 \T1/Roboto-LF/regular/n/6 tuning oca-si-o-nada
  []
 
 
-Underfull \hbox (badness 1152) in paragraph at lines 258--258
+Underfull \hbox (badness 1152) in paragraph at lines 269--269
 \T1/Roboto-LF/regular/n/6 pelo prÈ-treinamento
  []
 
 
-Underfull \hbox (badness 4084) in paragraph at lines 258--258
+Underfull \hbox (badness 4084) in paragraph at lines 269--269
 \T1/Roboto-LF/regular/n/6 an·-lise de fru-
  []
 
 
-Underfull \hbox (badness 2443) in paragraph at lines 258--258
+Underfull \hbox (badness 2443) in paragraph at lines 269--269
 []\T1/Roboto-LF/regular/n/6 Detection of ci-trus black
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 258--258
+Underfull \hbox (badness 10000) in paragraph at lines 269--269
 \T1/Roboto-LF/regular/n/6 learning-to-augment in-
  []
 
 
-Underfull \hbox (badness 4872) in paragraph at lines 258--258
+Underfull \hbox (badness 4872) in paragraph at lines 269--269
 []\T1/Roboto-LF/regular/n/6 Identificar blacks-pot
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 258--258
+Underfull \hbox (badness 10000) in paragraph at lines 269--269
 []\T1/Roboto-LF/regular/n/6 C‚meras di-gi-tais 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 258--258
+Underfull \hbox (badness 10000) in paragraph at lines 269--269
 \T1/Roboto-LF/regular/n/6 Diferentes mo-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 258--258
+Underfull \hbox (badness 10000) in paragraph at lines 269--269
 \T1/Roboto-LF/regular/n/6 de-los de CNN 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 258--258
+Underfull \hbox (badness 10000) in paragraph at lines 269--269
 [][]\T1/Roboto-LF/bold/n/6 99,5%[] \T1/Roboto-LF/regular/n/6 de acu-r·-cia
  []
 
 
-Underfull \hbox (badness 5847) in paragraph at lines 258--258
+Underfull \hbox (badness 5847) in paragraph at lines 269--269
 []\T1/Roboto-LF/regular/n/6 Risco de over-fit-ting
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 258--258
+Underfull \hbox (badness 10000) in paragraph at lines 269--269
 \T1/Roboto-LF/regular/n/6 pela des-pro-por-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 258--258
+Underfull \hbox (badness 10000) in paragraph at lines 269--269
 \T1/Roboto-LF/regular/n/6 Á„o en-tre da-ta-set
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 258--258
+Underfull \hbox (badness 10000) in paragraph at lines 269--269
 \T1/Roboto-LF/regular/n/6 e pro-fun-di-dade do
  []
 
 
-Underfull \hbox (badness 3128) in paragraph at lines 258--258
+Underfull \hbox (badness 3128) in paragraph at lines 269--269
 []\T1/Roboto-LF/regular/n/6 N„o va-lida em
  []
 
 
-Underfull \hbox (badness 8038) in paragraph at lines 258--258
+Underfull \hbox (badness 8038) in paragraph at lines 269--269
 \T1/Roboto-LF/regular/n/6 ou-tras va-ri-e-da-
  []
 
 File: imgs/base/fatec-rgt.png Graphic file (type png)
 <use imgs/base/fatec-rgt.png>
-Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 258.
+Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 269.
 (pdftex.def)             Requested size: 28.34218pt x 12.80365pt.
 File: imgs/base/governo-sp-secretaria-logo.png Graphic file (type png)
 <use imgs/base/governo-sp-secretaria-logo.png>
-Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 258.
+Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 269.
 (pdftex.def)             Requested size: 136.51715pt x 24.18501pt.
 File: imgs/base/cps-logo.png Graphic file (type png)
 <use imgs/base/cps-logo.png>
-Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 258.
+Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 269.
 (pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
 [6
 
 ]
 File: imgs/base/fatec-rgt.png Graphic file (type png)
 <use imgs/base/fatec-rgt.png>
-Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 279.
+Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 293.
 (pdftex.def)             Requested size: 28.34218pt x 12.80365pt.
 File: imgs/base/governo-sp-secretaria-logo.png Graphic file (type png)
 <use imgs/base/governo-sp-secretaria-logo.png>
-Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 279.
+Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 293.
 (pdftex.def)             Requested size: 136.51715pt x 24.18501pt.
 File: imgs/base/cps-logo.png Graphic file (type png)
 <use imgs/base/cps-logo.png>
-Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 279.
+Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 293.
 (pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
+<imgs/ferramental_icones.png, id=102, 1530.46782pt x 699.36281pt>
+File: imgs/ferramental_icones.png Graphic file (type png)
+<use imgs/ferramental_icones.png>
+Package pdftex.def Info: imgs/ferramental_icones.png  used on input line 293.
+(pdftex.def)             Requested size: 298.7553pt x 142.26047pt.
 File: imgs/wallpaper.jpg Graphic file (type jpg)
 <use imgs/wallpaper.jpg>
-Package pdftex.def Info: imgs/wallpaper.jpg  used on input line 279.
+Package pdftex.def Info: imgs/wallpaper.jpg  used on input line 293.
 (pdftex.def)             Requested size: 455.23724pt x 256.07095pt.
 File: imgs/base/fatec-rgt.png Graphic file (type png)
 <use imgs/base/fatec-rgt.png>
-Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 279.
+Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 293.
 (pdftex.def)             Requested size: 28.34218pt x 12.80365pt.
 File: imgs/base/governo-sp-secretaria-logo.png Graphic file (type png)
 <use imgs/base/governo-sp-secretaria-logo.png>
-Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 279.
+Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 293.
 (pdftex.def)             Requested size: 136.51715pt x 24.18501pt.
 File: imgs/base/cps-logo.png Graphic file (type png)
 <use imgs/base/cps-logo.png>
-Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 279.
+Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 293.
 (pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
  [7
 
-]
+ <./imgs/ferramental_icones.png (PNG copy)>]
 File: imgs/base/fatec-rgt.png Graphic file (type png)
 <use imgs/base/fatec-rgt.png>
-Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 300.
+Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 314.
 (pdftex.def)             Requested size: 28.34218pt x 12.80365pt.
 File: imgs/base/governo-sp-secretaria-logo.png Graphic file (type png)
 <use imgs/base/governo-sp-secretaria-logo.png>
-Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 300.
+Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 314.
 (pdftex.def)             Requested size: 136.51715pt x 24.18501pt.
 File: imgs/base/cps-logo.png Graphic file (type png)
 <use imgs/base/cps-logo.png>
-Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 300.
+Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 314.
 (pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
-<imgs/metodologia01.png, id=108, 1355.0625pt x 525.46312pt>
+<imgs/metodologia01.png, id=111, 1355.0625pt x 525.46312pt>
 File: imgs/metodologia01.png Graphic file (type png)
 <use imgs/metodologia01.png>
-Package pdftex.def Info: imgs/metodologia01.png  used on input line 300.
+Package pdftex.def Info: imgs/metodologia01.png  used on input line 314.
 (pdftex.def)             Requested size: 284.53017pt x 113.80623pt.
 File: imgs/base/fatec-rgt.png Graphic file (type png)
 <use imgs/base/fatec-rgt.png>
-Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 300.
+Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 314.
 (pdftex.def)             Requested size: 28.34218pt x 12.80365pt.
 File: imgs/base/governo-sp-secretaria-logo.png Graphic file (type png)
 <use imgs/base/governo-sp-secretaria-logo.png>
-Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 300.
+Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 314.
 (pdftex.def)             Requested size: 136.51715pt x 24.18501pt.
 File: imgs/base/cps-logo.png Graphic file (type png)
 <use imgs/base/cps-logo.png>
-Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 300.
+Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 314.
 (pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
  [8
 
  <./imgs/metodologia01.png (PNG copy)>]
 File: imgs/base/fatec-rgt.png Graphic file (type png)
 <use imgs/base/fatec-rgt.png>
-Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 314.
+Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 328.
 (pdftex.def)             Requested size: 28.34218pt x 12.80365pt.
 File: imgs/base/governo-sp-secretaria-logo.png Graphic file (type png)
 <use imgs/base/governo-sp-secretaria-logo.png>
-Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 314.
+Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 328.
 (pdftex.def)             Requested size: 136.51715pt x 24.18501pt.
 File: imgs/base/cps-logo.png Graphic file (type png)
 <use imgs/base/cps-logo.png>
-Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 314.
+Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 328.
 (pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
-<imgs/metodologia02.png, id=116, 1355.0625pt x 525.46312pt>
+<imgs/metodologia02.png, id=119, 1355.0625pt x 525.46312pt>
 File: imgs/metodologia02.png Graphic file (type png)
 <use imgs/metodologia02.png>
-Package pdftex.def Info: imgs/metodologia02.png  used on input line 314.
+Package pdftex.def Info: imgs/metodologia02.png  used on input line 328.
 (pdftex.def)             Requested size: 284.53017pt x 113.80623pt.
 File: imgs/base/fatec-rgt.png Graphic file (type png)
 <use imgs/base/fatec-rgt.png>
-Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 314.
+Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 328.
 (pdftex.def)             Requested size: 28.34218pt x 12.80365pt.
 File: imgs/base/governo-sp-secretaria-logo.png Graphic file (type png)
 <use imgs/base/governo-sp-secretaria-logo.png>
-Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 314.
+Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 328.
 (pdftex.def)             Requested size: 136.51715pt x 24.18501pt.
 File: imgs/base/cps-logo.png Graphic file (type png)
 <use imgs/base/cps-logo.png>
-Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 314.
+Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 328.
 (pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
  [9
 
  <./imgs/metodologia02.png (PNG copy)>]
 File: imgs/base/fatec-rgt.png Graphic file (type png)
 <use imgs/base/fatec-rgt.png>
-Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 328.
+Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 342.
 (pdftex.def)             Requested size: 28.34218pt x 12.80365pt.
 File: imgs/base/governo-sp-secretaria-logo.png Graphic file (type png)
 <use imgs/base/governo-sp-secretaria-logo.png>
-Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 328.
+Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 342.
 (pdftex.def)             Requested size: 136.51715pt x 24.18501pt.
 File: imgs/base/cps-logo.png Graphic file (type png)
 <use imgs/base/cps-logo.png>
-Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 328.
+Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 342.
 (pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
-<imgs/metodologia03.png, id=124, 1355.0625pt x 525.46312pt>
+<imgs/metodologia03.png, id=127, 1355.0625pt x 525.46312pt>
 File: imgs/metodologia03.png Graphic file (type png)
 <use imgs/metodologia03.png>
-Package pdftex.def Info: imgs/metodologia03.png  used on input line 328.
+Package pdftex.def Info: imgs/metodologia03.png  used on input line 342.
 (pdftex.def)             Requested size: 284.53017pt x 113.80623pt.
 File: imgs/base/fatec-rgt.png Graphic file (type png)
 <use imgs/base/fatec-rgt.png>
-Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 328.
+Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 342.
 (pdftex.def)             Requested size: 28.34218pt x 12.80365pt.
 File: imgs/base/governo-sp-secretaria-logo.png Graphic file (type png)
 <use imgs/base/governo-sp-secretaria-logo.png>
-Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 328.
+Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 342.
 (pdftex.def)             Requested size: 136.51715pt x 24.18501pt.
 File: imgs/base/cps-logo.png Graphic file (type png)
 <use imgs/base/cps-logo.png>
-Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 328.
+Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 342.
 (pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
  [10
 
  <./imgs/metodologia03.png (PNG copy)>]
 File: imgs/base/fatec-rgt.png Graphic file (type png)
 <use imgs/base/fatec-rgt.png>
-Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 342.
+Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 356.
 (pdftex.def)             Requested size: 28.34218pt x 12.80365pt.
 File: imgs/base/governo-sp-secretaria-logo.png Graphic file (type png)
 <use imgs/base/governo-sp-secretaria-logo.png>
-Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 342.
+Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 356.
 (pdftex.def)             Requested size: 136.51715pt x 24.18501pt.
 File: imgs/base/cps-logo.png Graphic file (type png)
 <use imgs/base/cps-logo.png>
-Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 342.
+Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 356.
 (pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
-<imgs/metodologia04.png, id=132, 1355.0625pt x 525.46312pt>
+<imgs/metodologia04.png, id=135, 1355.0625pt x 525.46312pt>
 File: imgs/metodologia04.png Graphic file (type png)
 <use imgs/metodologia04.png>
-Package pdftex.def Info: imgs/metodologia04.png  used on input line 342.
+Package pdftex.def Info: imgs/metodologia04.png  used on input line 356.
 (pdftex.def)             Requested size: 284.53017pt x 113.80623pt.
 File: imgs/base/fatec-rgt.png Graphic file (type png)
 <use imgs/base/fatec-rgt.png>
-Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 342.
+Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 356.
 (pdftex.def)             Requested size: 28.34218pt x 12.80365pt.
 File: imgs/base/governo-sp-secretaria-logo.png Graphic file (type png)
 <use imgs/base/governo-sp-secretaria-logo.png>
-Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 342.
+Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 356.
 (pdftex.def)             Requested size: 136.51715pt x 24.18501pt.
 File: imgs/base/cps-logo.png Graphic file (type png)
 <use imgs/base/cps-logo.png>
-Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 342.
+Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 356.
 (pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
  [11
 
  <./imgs/metodologia04.png (PNG copy)>]
 File: imgs/base/fatec-rgt.png Graphic file (type png)
 <use imgs/base/fatec-rgt.png>
-Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 362.
+Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 374.
 (pdftex.def)             Requested size: 28.34218pt x 12.80365pt.
 File: imgs/base/governo-sp-secretaria-logo.png Graphic file (type png)
 <use imgs/base/governo-sp-secretaria-logo.png>
-Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 362.
+Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 374.
 (pdftex.def)             Requested size: 136.51715pt x 24.18501pt.
 File: imgs/base/cps-logo.png Graphic file (type png)
 <use imgs/base/cps-logo.png>
-Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 362.
+Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 374.
 (pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
 File: imgs/wallpaper.jpg Graphic file (type jpg)
 <use imgs/wallpaper.jpg>
-Package pdftex.def Info: imgs/wallpaper.jpg  used on input line 362.
+Package pdftex.def Info: imgs/wallpaper.jpg  used on input line 374.
 (pdftex.def)             Requested size: 455.23724pt x 256.07095pt.
 File: imgs/base/fatec-rgt.png Graphic file (type png)
 <use imgs/base/fatec-rgt.png>
-Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 362.
+Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 374.
 (pdftex.def)             Requested size: 28.34218pt x 12.80365pt.
 File: imgs/base/governo-sp-secretaria-logo.png Graphic file (type png)
 <use imgs/base/governo-sp-secretaria-logo.png>
-Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 362.
+Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 374.
 (pdftex.def)             Requested size: 136.51715pt x 24.18501pt.
 File: imgs/base/cps-logo.png Graphic file (type png)
 <use imgs/base/cps-logo.png>
-Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 362.
+Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 374.
 (pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
  [12
 
 ]
 File: imgs/base/fatec-rgt.png Graphic file (type png)
 <use imgs/base/fatec-rgt.png>
-Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 400.
+Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 412.
 (pdftex.def)             Requested size: 28.34218pt x 12.80365pt.
 File: imgs/base/governo-sp-secretaria-logo.png Graphic file (type png)
 <use imgs/base/governo-sp-secretaria-logo.png>
-Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 400.
+Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 412.
 (pdftex.def)             Requested size: 136.51715pt x 24.18501pt.
 File: imgs/base/cps-logo.png Graphic file (type png)
 <use imgs/base/cps-logo.png>
-Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 400.
+Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 412.
 (pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
 LaTeX Font Info:    Font shape `T1/Roboto-LF/b/n' aliased to
-(Font)              `T1/Roboto-LF/bold/n' on input line 400.
+(Font)              `T1/Roboto-LF/bold/n' on input line 412.
 LaTeX Font Info:    Font shape `T1/Roboto-LF/bold/n' will be
-(Font)              scaled to size 14.4pt on input line 400.
+(Font)              scaled to size 14.4pt on input line 412.
 File: imgs/wallpaper.jpg Graphic file (type jpg)
 <use imgs/wallpaper.jpg>
-Package pdftex.def Info: imgs/wallpaper.jpg  used on input line 400.
+Package pdftex.def Info: imgs/wallpaper.jpg  used on input line 412.
 (pdftex.def)             Requested size: 455.23724pt x 256.07095pt.
 File: imgs/base/fatec-rgt.png Graphic file (type png)
 <use imgs/base/fatec-rgt.png>
-Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 400.
+Package pdftex.def Info: imgs/base/fatec-rgt.png  used on input line 412.
 (pdftex.def)             Requested size: 28.34218pt x 12.80365pt.
 File: imgs/base/governo-sp-secretaria-logo.png Graphic file (type png)
 <use imgs/base/governo-sp-secretaria-logo.png>
-Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 400.
+Package pdftex.def Info: imgs/base/governo-sp-secretaria-logo.png  used on input line 412.
 (pdftex.def)             Requested size: 136.51715pt x 24.18501pt.
 File: imgs/base/cps-logo.png Graphic file (type png)
 <use imgs/base/cps-logo.png>
-Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 400.
+Package pdftex.def Info: imgs/base/cps-logo.png  used on input line 412.
 (pdftex.def)             Requested size: 25.4144pt x 17.07182pt.
  [13
 
@@ -1478,17 +1482,17 @@ Package rerunfilecheck Info: File `apresentacao.out' has not changed.
 (rerunfilecheck)             Checksum: ECF863D38042DDF11A182199CF0A3BBD;745.
  ) 
 Here is how much of TeX's memory you used:
- 26883 strings out of 467691
- 539154 string characters out of 5414987
- 925446 words of memory out of 5000000
- 55346 multiletter control sequences out of 15000+600000
+ 26897 strings out of 467691
+ 539443 string characters out of 5414987
+ 925448 words of memory out of 5000000
+ 55360 multiletter control sequences out of 15000+600000
  709606 words of font info for 86 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 128i,18n,123p,636b,777s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 128i,18n,123p,607b,777s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/guilh/AppData/Local/Programs/MiKTeX/fonts/type1/google/roboto/Roboto-Bold.pfb><C:/Users/guilh/AppData/Local/Programs/MiKTeX/fonts/type1/google/roboto/Roboto-Italic.pfb><C:/Users/guilh/AppData/Local/Programs/MiKTeX/fonts/type1/google/roboto/Roboto-Regular.pfb>
-Output written on apresentacao.pdf (13 pages, 2488819 bytes).
+Output written on apresentacao.pdf (13 pages, 1412194 bytes).
 PDF statistics:
- 177 PDF objects out of 1000 (max. 8388607)
+ 180 PDF objects out of 1000 (max. 8388607)
  34 named destinations out of 1000 (max. 500000)
- 144 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 154 words of extra memory for PDF output out of 10000 (max. 10000000)
 
